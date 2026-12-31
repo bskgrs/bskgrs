@@ -24,11 +24,7 @@
 </td>
 <td width="50%">
 
-**RESEARCH NOTES**
 
-- Begin with a meaningful question.
-- Make uncertainty and assumptions visible.
-- Validate before recommending.
 
 `Python` · `SQL` · `R` · `Trino` · `Tableau`
 
@@ -36,4 +32,4 @@
 </tr>
 </table>
 
-<p align="center"><sub>Independent research prototypes · Reviewed source snapshots · No private data or third-party media</sub></p>
+
