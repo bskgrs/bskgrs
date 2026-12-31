@@ -22,12 +22,5 @@
 
 `Python`  `SQL`  `R`  `Tableau`  `Statistical modelling`  `Validation`  `Reproducibility`
 
-### 03 / Working principles
 
-- Start with a meaningful question.
-- Keep assumptions visible and results reproducible.
-- Make uncertainty explicit before turning analysis into a recommendation.
 
----
-
-<p align="center"><sub>Independent research prototypes · Reviewed source snapshots · No private data or third-party media</sub></p>
