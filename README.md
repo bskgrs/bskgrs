@@ -26,7 +26,7 @@
 
 
 
-`Python` · `SQL` · `R` · `Trino` · `Tableau`
+
 
 </td>
 </tr>
