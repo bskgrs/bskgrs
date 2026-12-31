@@ -1,33 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Data, decisions and performance</title>
-  <desc id="desc">A dark editorial banner with a subtle statistical curve, data points, and mint and lavender accents.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#182025"/><stop offset="1" stop-color="#10151C"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#A8B2BD" stroke-width="0.7" opacity=".10"/>
-    </pattern>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#A9BDF8"/><stop offset="1" stop-color="#7AD9BB"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="1198" height="298" rx="28" fill="url(#background)" stroke="#364048"/>
-  <rect x="738" y="20" width="440" height="260" rx="20" fill="url(#grid)"/>
-  <g opacity=".8" fill="none" stroke="#A9BDF8" stroke-width="1">
-    <path d="M760 250 H1152 M760 64 V250" opacity=".5"/>
-    <path d="M760 192 C842 202 860 100 929 110 S1022 192 1084 88 S1132 73 1152 52" stroke-dasharray="3 8" opacity=".3"/>
-    <path d="M760 225 L1152 225 M760 169L1152 169 M760 113L1152 113" opacity=".3"/>
-  </g>
-  <path d="M765 213 C828 206 863 183 909 166 S983 183 1015 134 S1092 112 1152 72" stroke="url(#line)" stroke-width="4" fill="none" stroke-linecap="round"/>
-  <g fill="#80DEC1">
-    <circle cx="765" cy="213" r="4"/><circle cx="909" cy="166" r="5"/><circle cx="1015" cy="134" r="5"/><circle cx="1152" cy="72" r="5"/>
-  </g>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="48" y="54" font-size="14" letter-spacing="4" font-weight="700" fill="#80DEC1">BSKGRS / PORTFOLIO</text>
-    <text x="48" y="122" font-size="49" font-weight="700" letter-spacing="-1" fill="#F5F5F1">DATA, DECISIONS</text>
-    <text x="48" y="181" font-size="49" font-weight="700" letter-spacing="-1" fill="#F5F5F1">&amp; PERFORMANCE.</text>
-    <text x="50" y="224" font-size="19" letter-spacing=".4" fill="#A9BDF8">Applied statistics  /  Sports analytics</text>
-    <text x="50" y="266" font-size="12" letter-spacing="3" fill="#C1C9CB">MODEL  ·  VALIDATE  ·  DECIDE</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Data, decisions, performance</title><desc id="desc">Dark violet portfolio dashboard with editorial heading, three selected projects, toolkit, and abstract analytic motifs. Decorative charts do not represent measured performance.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f0b17"/><stop offset="1" stop-color="#1b1227"/></linearGradient><linearGradient id="v" x2="1" y2="1"><stop stop-color="#a98aff"/><stop offset="1" stop-color="#ef80c8"/></linearGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#9c81c3" stroke-width=".7" opacity=".16"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="438" rx="28" fill="url(#bg)" stroke="#352844"/><rect x="14" y="14" width="1172" height="412" rx="20" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="24" y="24" width="760" height="250" rx="19" fill="#1b162a" stroke="#493763"/><rect x="24" y="24" width="760" height="250" rx="19" fill="url(#grid)" opacity=".48"/>
+<circle cx="57" cy="55" r="5" fill="#e899f4"/><text x="71" y="60" font-size="12" letter-spacing="3" fill="#d9b8ff">BSKGRS  /  WORKSPACE</text>
+<text x="48" y="118" font-size="45" font-weight="700" letter-spacing="-1.4" fill="#faf8ff">DATA // DECISIONS</text><text x="48" y="168" font-size="45" font-weight="700" letter-spacing="-1.4" fill="#faf8ff">// PERFORMANCE</text>
+<text x="49" y="209" font-size="20" fill="#d4b9fa">STATISTICS  ·  SPORTS ANALYTICS</text><text x="49" y="246" font-size="12" letter-spacing="2.2" fill="#a79ab9">ANKARA UNIVERSITY  /  INDEPENDENT PROJECTS</text>
+<rect x="670" y="44" width="90" height="22" rx="11" fill="#332345" stroke="#6c4b91"/><text x="715" y="59" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.8" fill="#e6cfff">PORTFOLIO</text>
+<rect x="800" y="24" width="376" height="250" rx="19" fill="#1b162a" stroke="#493763"/>
+<text x="824" y="60" font-size="12" letter-spacing="2.1" fill="#d3b7f7">PROJECT INDEX</text>
+<circle cx="907" cy="151" r="63" fill="none" stroke="#392b50" stroke-width="12"/><circle cx="907" cy="151" r="63" fill="none" stroke="url(#v)" stroke-width="12" stroke-dasharray="103 29 74 29 101 60" transform="rotate(-90 907 151)" stroke-linecap="round"/>
+<text x="907" y="165" text-anchor="middle" font-size="43" font-weight="700" fill="#f6ecff">03</text>
+<g font-size="15" fill="#e8dafb"><circle cx="1012" cy="114" r="4" fill="#af86ff"/><text x="1024" y="119">Race strategy</text><circle cx="1012" cy="151" r="4" fill="#e98bca"/><text x="1024" y="156">Data integrity</text><circle cx="1012" cy="188" r="4" fill="#d2b4ff"/><text x="1024" y="193">Swim analysis</text></g>
+<text x="824" y="244" font-size="11" letter-spacing="2" fill="#aa9abf">SELECTED RESEARCH PROTOTYPES</text>
+<rect x="24" y="290" width="570" height="126" rx="18" fill="#1b162a" stroke="#493763"/><text x="47" y="324" font-size="12" letter-spacing="2" fill="#c7a8f5">TOOLKIT</text>
+<g font-size="16" font-weight="700" fill="#f0e7fc"><rect x="47" y="347" width="92" height="42" rx="10" fill="#34234b"/><text x="93" y="373" text-anchor="middle">Python</text><rect x="148" y="347" width="67" height="42" rx="10" fill="#34234b"/><text x="181" y="373" text-anchor="middle">SQL</text><rect x="224" y="347" width="49" height="42" rx="10" fill="#34234b"/><text x="248" y="373" text-anchor="middle">R</text><rect x="282" y="347" width="79" height="42" rx="10" fill="#34234b"/><text x="321" y="373" text-anchor="middle">Trino</text><rect x="370" y="347" width="106" height="42" rx="10" fill="#34234b"/><text x="423" y="373" text-anchor="middle">Tableau</text></g>
+<rect x="610" y="290" width="566" height="126" rx="18" fill="#1b162a" stroke="#493763"/><text x="634" y="324" font-size="12" letter-spacing="2" fill="#c7a8f5">RESEARCH FOCUS</text><text x="634" y="355" font-size="18" fill="#faf8ff">Statistical inference  ·  Model validation</text><text x="634" y="384" font-size="18" fill="#faf8ff">Decision support</text>
+<g stroke="#e98bca" fill="none" opacity=".55" stroke-width="2"><path d="M1030 385V364H1044V352H1058V370H1072V340H1086V356H1100V328H1114V349H1128V321H1142V385Z"/><path d="M1030 391H1144" stroke="#6e527f"/></g><text x="1030" y="405" font-size="9" letter-spacing="1" fill="#b59dc6">ILLUSTRATIVE</text>
+</g></svg>
